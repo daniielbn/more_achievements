@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "more_achievements",
+	"version": "${version}",
+	"name": "more_achievements",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/more_achievements/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.daniel.More_achievements"
+		],
+		"client": [
+			"com.daniel.More_achievementsClient"
+		],
+		"fabric-datagen": [
+			"com.daniel.More_achievementsDataGenerator"
+		]
+	},
+	"mixins": [
+		"more_achievements.mixins.json",
+		{
+			"config": "more_achievements.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.9",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
